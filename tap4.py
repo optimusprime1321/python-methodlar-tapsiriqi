@@ -1,0 +1,2 @@
+neticeler = {10, 20, 10, 30, 20, 50, 40}
+print(neticeler)
